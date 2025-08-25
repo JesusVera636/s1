@@ -1,0 +1,110 @@
+@font-face {
+    font-family: RuneScape;
+    src: url('data/RS-Chat.ttf');
+} 
+
+img {
+    max-width: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: aquamarine;
+    margin-top: 0px;
+    margin-bottom: 50px;
+    width: 100%;
+    height: 100%;
+}
+
+h2 {
+    margin: 0;
+}
+
+footer {
+    background-color: bisque;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.div-bg {
+    background-image: url('./data/hideo.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 100%;
+    height: 250px;
+    position:relative;
+}
+
+.font-rs {
+    font-family: RuneScape;
+    color: yellow;
+}
+
+.contacto {
+    margin-top: 1px;
+    margin-bottom: -21px;
+}
+
+.logo {
+    font-family: RuneScape;
+    color: yellow;
+    margin-left: 96%;
+    font-size: 72px;
+}
+
+.title {
+    margin: auto;
+    margin-top: 50px;
+    width: 100%;
+    height: 20%;
+    text-align: center;
+    font-size: xx-large;
+    color: rgb(0, 119, 255);
+}
+
+.subtitle {
+    margin: auto;
+    width: 100%;
+    height: 10%;
+    text-align: center;
+    color: rgb(23, 65, 156);
+}
+
+.fondo {
+    background-color: aquamarine;
+    margin-top: 0px;
+    width: 100%;
+    height: 100%;
+}
+
+.left {
+    float: left;
+    width: 30%;
+}
+
+.register {
+    float: right;
+    position: fixed;
+    right: 0;
+    top: 0;
+    filter: invert(100%) sepia(76%) saturate(7490%) hue-rotate(357deg) brightness(109%) contrast(104%);
+}
+
+.reg_text {
+    float: right;
+    font-family: RuneScape;
+    margin-top: 5px;
+    margin-left: 2px;
+}
+
+@media screen and (max-width: 800px) {
+    .left {
+        width: 40%;
+        margin-left: 1%;
+    }
+    .div-bg {
+        height: 150px;
+    }
+}

@@ -1,0 +1,1 @@
+var nom = user_info.nom_com;

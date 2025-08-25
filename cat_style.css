@@ -1,0 +1,99 @@
+
+.adv-bg {
+    background-image: url('./data/aventura.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 150px;
+    height: 100px;
+    position:relative;
+    margin-left: 30%;
+    margin-top: 15%;
+    text-align: center;
+}
+
+.act-bg {
+    background-image: url('./data/accion.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 150px;
+    height: 100px;
+    position:relative;
+    margin-left: 30%;
+    margin-top: 15%;
+    text-align: center;
+}
+
+.ter-bg {
+    background-image: url('./data/terror.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 150px;
+    height: 100px;
+    position:relative;
+    margin-left: 30%;
+    margin-top: 15%;
+    text-align: center;
+}
+
+.str-bg {
+    background-image: url('./data/estrategia.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 150px;
+    height: 100px;
+    position:relative;
+    margin-left: 30%;
+    margin-top: 10%;
+    margin-bottom: 15%;
+    text-align: center;
+}
+
+.par-bg {
+    background-image: url('./data/party.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 150px;
+    height: 100px;
+    position:relative;
+    margin-left: 30%;
+    margin-top: 10%;
+    margin-bottom: 15%;
+    text-align: center;
+}
+
+.game-cover {
+    width: 200px;
+    height: 400px;
+    object-fit: cover;
+    margin-left: 10%;
+    margin-top: 5%;
+    float: left;
+}
+
+.detalle {
+    text-align: start;
+    float: left;
+    margin-top: 5%;
+    margin-left: 15px;
+}
+
+.spacer{
+  margin-bottom: 0px;
+  visibility: hidden; 
+}
+
+@media screen and (max-width: 800px) {
+    .game-cover {
+        width: 150px;
+        height: 300px;
+        margin-left: 30%;
+    }
+    .spacer {
+        margin-bottom: 1080px;
+    }
+}
